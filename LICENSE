@@ -1,27 +1,167 @@
 Die Desktop-App wurde von der zafaco GmbH im Auftrag der Bundesnetzagentur entwickelt.
 
-© 2018 - 2025 zafaco GmbH. Alle Rechte vorbehalten.
+© 2017 - 2026 zafaco GmbH. Alle Rechte vorbehalten.
 
 Die Breitbandmessung nutzt folgende Open Source Komponenten:
 
-Nopoll: a websocket toolkit
-Verfügbar unter: https://github.com/ASPLes/nopoll
-Lizenz: LGPLv2.1 (https://github.com/ASPLes/nopoll/blob/master/COPYING)
-Angepasste Version verfügbar unter: https://github.com/zafaco/nopoll
+7zip-bin: Verfügbar unter: https://github.com/develar/7zip-bin
+Lizenz: MIT (https://github.com/develar/7zip-bin/blob/master/LICENSE.txt)
 
-json11: A tiny JSON library for C++11
-Verfügbar unter: https://github.com/dropbox/json11
-Lizenz: MIT (https://github.com/dropbox/json11/blob/master/LICENSE.txt)
+ajv: Verfügbar unter: https://github.com/epoberezkin/ajv
+Lizenz: MIT (https://github.com/epoberezkin/ajv/blob/master/LICENSE)
 
-jQuery JavaScript Library
-Verfügbar unter: https://github.com/jquery/jquery
-Lizenz: MIT (https://github.com/jquery/jquery/blob/master/LICENSE.txt)
+async: Verfügbar unter: https://github.com/caolan/async
+Lizenz: MIT (https://github.com/caolan/async/blob/master/LICENSE)
 
-browser-report
-Verfügbar unter: https://github.com/keithws/browser-report
-Lizenz: MIT (https://github.com/keithws/browser-report/blob/master/LICENSE)9
+auth0-js: Verfügbar unter: https://github.com/auth0/auth0.js
+Lizenz: MIT (https://github.com/auth0/auth0.js/blob/master/LICENSE)
 
-forge
-Verfügbar unter: https://github.com/digitalbazaar/forge
+auto-launch: Verfügbar unter: https://github.com/4ver/node-auto-launch
+Lizenz: MIT (https://github.com/Teamwork/node-auto-launch/blob/master/LICENSE.md)
+
+bizzby-lsb-release: Verfügbar unter: https://github.com/Bizzby/lsb-release
+Lizenz: MIT (https://github.com/Bizzby/lsb-release/blob/master/LICENSE)
+
+browser-report: Verfügbar unter: https://github.com/keithws/browser-report
+Lizenz: MIT (https://github.com/keithws/browser-report/blob/master/LICENSE)
+
+bufferutil: Verfügbar unter: https://github.com/websockets/bufferutil
+Lizenz: MIT (https://github.com/websockets/bufferutil/blob/master/LICENSE)
+
+diskusage: Verfügbar unter: https://github.com/jduncanator/node-diskusage
+Lizenz: MIT (https://github.com/jduncanator/node-diskusage/blob/master/LICENSE)
+
+electron: Verfügbar unter: https://github.com/electron/electron
+Lizenz: MIT (https://github.com/electron/electron/blob/master/LICENSE)
+
+electron-builder: Verfügbar unter: https://github.com/electron-userland/electron-builder
+Lizenz: MIT (https://github.com/electron-userland/electron-builder/blob/master/LICENSE)
+
+electron-cookies: Verfügbar unter: https://github.com/hstove/electron-cookies
+Lizenz: MIT (https://github.com/hstove/electron-cookies/blob/master/LICENSE.txt)
+
+file-saver: Verfügbar unter: https://github.com/eligrey/FileSaver.js
+Lizenz: MIT (https://github.com/eligrey/FileSaver.js/blob/master/LICENSE.md)
+
+fs-extra: Verfügbar unter: https://github.com/jprichardson/node-fs-extra
+Lizenz: MIT (https://github.com/jprichardson/node-fs-extra/blob/master/LICENSE)
+
+gsap: Verfügbar unter: https://github.com/greensock/GreenSock-JS
+Lizenz: Standard "No Charge" GreenSock License (https://greensock.com/standard-license)
+
+htmlparser2: Verfügbar unter: https://github.com/fb55/htmlparser2
+Lizenz: MIT (https://github.com/fb55/htmlparser2/blob/master/LICENSE)
+
+is-charging: Verfügbar unter: https://github.com/gillstrom/is-charging
+Lizenz: MIT (https://github.com/gillstrom/is-charging/blob/master/license)
+
+isomorphic-fetch: Verfügbar unter: https://github.com/matthew-andrews/isomorphic-fetch
+Lizenz: MIT (https://github.com/matthew-andrews/isomorphic-fetch/blob/master/LICENSE)
+
+localforage: Verfügbar unter: https://github.com/localForage/localForage
+Lizenz: Apache License, Version 2.0 (https://github.com/localForage/localForage/blob/master/LICENSE)
+
+material-ui: Verfügbar unter: https://github.com/callemall/material-ui
+Lizenz: MIT (https://github.com/mui-org/material-ui/blob/v1-beta/LICENSE)
+
+moment: Verfügbar unter: https://github.com/moment/moment
+Lizenz: MIT (https://github.com/moment/moment/blob/develop/LICENSE)
+
+needle: Verfügbar unter: https://github.com/tomas/needle
+Lizenz: MIT (https://github.com/tomas/needle/blob/master/license.txt)
+
+net-snmp: Verfügbar unter: https://github.com/stephenwvickers/node-net-snmp
+Lizenz: MIT (https://github.com/stephenwvickers/node-net-snmp/blob/master/README.md)
+
+network: Verfügbar unter: https://github.com/tomas/network
+Lizenz: MIT (https://github.com/tomas/network/blob/master/README.md)
+
+node-forge: Verfügbar unter: https://github.com/digitalbazaar/forge
 Lizenz: New BSD License (3-clause) (https://github.com/digitalbazaar/forge/blob/master/LICENSE)
 
+node-ssdp: Verfügbar unter: https://github.com/diversario/node-ssdp
+Lizenz: MIT (https://github.com/diversario/node-ssdp/blob/master/LICENSE.md)
+
+nodejs: Verfügbar unter: https://github.com/nodejs/node
+Lizenz: MIT (https://github.com/nodejs/node/blob/master/LICENSE)
+
+ping: Verfügbar unter: https://github.com/danielzzz/node-ping
+Lizenz: MIT (https://github.com/danielzzz/node-ping/blob/master/LICENSE)
+
+react: Verfügbar unter: https://github.com/facebook/react
+Lizenz: MIT (https://github.com/facebook/react/blob/master/LICENSE)
+
+react-gsap-enhancer: Verfügbar unter: https://github.com/azazdeaz/react-gsap-enhancer
+Lizenz: MIT (https://github.com/azazdeaz/react-gsap-enhancer/blob/master/LICENSE)
+
+react-collapsible: Verfügbar unter: https://github.com/glennflanagan/react-collapsible
+Lizenz: MIT (https://github.com/glennflanagan/react-collapsible/blob/develop/LICENSE.md)
+
+react-materialize: Verfügbar unter: https://github.com/react-materialize/react-materialize
+Lizenz: MIT (https://github.com/react-materialize/react-materialize/blob/master/LICENSE)
+
+react-motion: Verfügbar unter: https://github.com/chenglou/react-motion
+Lizenz: MIT (https://github.com/chenglou/react-motion/blob/master/LICENSE)
+
+react-number-format: Verfügbar unter: https://github.com/s-yadav/react-number-format
+Lizenz: MIT (https://github.com/s-yadav/react-number-format/blob/master/MIT-LICENSE.txt)
+
+react-redux: Verfügbar unter: https://github.com/reactjs/react-redux
+Lizenz: MIT (https://github.com/reactjs/react-redux/blob/master/LICENSE.md)
+
+react-router: Verfügbar unter: https://github.com/ReactTraining/react-router
+Lizenz: MIT (https://github.com/ReactTraining/react-router/blob/master/LICENSE.md)
+
+react-router-dom: Verfügbar unter: https://github.com/ReactTraining/react-router
+Lizenz: MIT (https://github.com/ReactTraining/react-router/blob/master/LICENSE.md)
+
+react-scripts: Verfügbar unter: https://github.com/facebookincubator/create-react-app
+Lizenz: MIT (https://github.com/facebookincubator/create-react-app/blob/master/LICENSE)
+
+react-select: Verfügbar unter: https://github.com/JedWatson/react-select
+Lizenz: MIT (https://github.com/JedWatson/react-select/blob/master/LICENSE)
+
+react-time: Verfügbar unter: https://github.com/andreypopp/react-time
+Lizenz: MIT (https://github.com/andreypopp/react-time/blob/master/LICENSE)
+
+redux: Verfügbar unter: https://github.com/reactjs/redux
+Lizenz: MIT (https://github.com/reactjs/redux/blob/master/LICENSE.md)
+
+redux-action-buffer: Verfügbar unter: https://www.npmjs.com/package/redux-action-buffer
+Lizenz: MIT (https://opensource.org/licenses/MIT)
+
+redux-logger: Verfügbar unter: https://github.com/theaqua/redux-logger
+Lizenz: MIT (https://github.com/evgenyrodionov/redux-logger/blob/master/LICENSE)
+
+redux-persist: Verfügbar unter: https://www.npmjs.com/package/redux-persist
+Lizenz: MIT (https://opensource.org/licenses/MIT)
+
+redux-persist-storage-node: Verfügbar unter: https://github.com/odensc/redux-persist-storage-node
+Lizenz: MIT (https://opensource.org/licenses/MIT)
+
+redux-persist-transform-encrypt: Verfügbar unter: https://github.com/maxdeviant/redux-persist-transform-encrypt
+Lizenz: MIT (https://github.com/maxdeviant/redux-persist-transform-encrypt/blob/master/LICENSE)
+
+request: Verfügbar unter: https://github.com/request/request
+Lizenz: Apache License, Version 2.0 (https://github.com/request/request/blob/master/LICENSE)
+
+Sentry: Verfügbar unter: https://github.com/getsentry/sentry
+Lizenz: Business Source License 1.1 (https://github.com/getsentry/sentry/blob/master/LICENSE)
+
+tiny-worker: Verfügbar unter: https://github.com/avoidwork/tiny-worker
+Lizenz: New BSD License (3-clause) (https://github.com/avoidwork/tiny-worker/blob/master/LICENSE)
+
+tr-064: Verfügbar unter: https://github.com/hendrikw01/tr-064
+Lizenz: Apache License, Version 2.0 (https://github.com/hendrikw01/tr-064/blob/master/LICENSE)
+
+utf-8-validate: Verfügbar unter: https://github.com/websockets/utf-8-validate
+Lizenz: MIT (https://github.com/websockets/utf-8-validate/blob/master/LICENSE)
+
+wmic: Verfügbar unter: https://github.com/tomas/wmic
+Lizenz: MIT (https://github.com/tomas/wmic)
+
+ws: Verfügbar unter: https://github.com/websockets/ws
+Lizenz: MIT (https://github.com/websockets/ws/blob/master/LICENSE)
+
+xml2js: Verfügbar unter: https://github.com/Leonidas-from-XIV/node-xml2js
+Lizenz: MIT (https://github.com/Leonidas-from-XIV/node-xml2js/blob/master/LICENSE)
