@@ -1,4 +1,4 @@
-pkgbase = festnetz-check
+pkgbase = festnetz-check-bin
 	pkgdesc = Der Festnetz-Check erlaubt es Ihnen, die tatsächliche Datenübertragungsrate Ihres Breitbandanschlusses zu messen. Weitere Informationen erhalten Sie unter https://breitbandmessung.de
 	pkgver = 3.13.0
 	pkgrel = 1
@@ -17,4 +17,4 @@ pkgbase = festnetz-check
 	sha256sums = 551a5ca1648d490a9e562bdb1c076d153a49244727f831e60347482d5886f883
 	sha256sums = SKIP
 
-pkgname = festnetz-check
+pkgname = festnetz-check-bin

@@ -1,9 +1,9 @@
 # Maintainer: Christian Wichmann <christian@overcoded.dev>
-# Previous Maintainer: Vincent Ceylan <aur@egn.mozmail.com>
+# Contributor: Vincent Ceylan <aur@egn.mozmail.com>
 # Contributor: Posi <posi1981@gmail.com>
 # Contributor: Linus Dierheimer <Linus@Dierheimer.de>
 
-pkgname=festnetz-check
+pkgname=festnetz-check-bin
 pkgver=3.13.0
 pkgrel=1
 pkgdesc="Der Festnetz-Check erlaubt es Ihnen, die tatsächliche Datenübertragungsrate Ihres Breitbandanschlusses zu messen. Weitere Informationen erhalten Sie unter https://breitbandmessung.de"
@@ -17,6 +17,7 @@ depends=("net-tools")
 makedepends=("asar")
 provides=("festnetz-check=${pkgver}")
 conflicts=("breitbandmessung" "festnetz-check")
+# the app was renamed from breitbandmessung to festnetz-check in version 3.13.0
 replaces=("breitbandmessung<3.13.0")
 
 build() {
